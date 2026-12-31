@@ -1,0 +1,26 @@
+{
+    "arzanabila": {
+        "name": "arza",
+        "email": "arza3@gmail.com",
+        "photo": "photos\\arzanabila.jpg",
+        "entries": {
+            "2026-12-31": {
+                "level": 1,
+                "items": [
+                    [
+                        "bahagia"
+                    ],
+                    [
+                        "senyum"
+                    ],
+                    [
+                        "membuang sampah"
+                    ]
+                ],
+                "note": ""
+            }
+        },
+        "salt": "d00d2ec6dd7913372fbb57d93bd179d4",
+        "hash": "8c056a53af2fe71ed627d3c3157f552e60db983f1f9b783f4e8cc68e15aac8b1"
+    }
+}
